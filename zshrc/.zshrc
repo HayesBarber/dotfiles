@@ -10,6 +10,7 @@ alias rtc="revert_to_commit"
 alias tree="tree -C -F --dirsfirst"
 alias ls="tree -L 1"
 alias lg="lazygit"
+alias ff="fastfetch"
 
 millis() {
     python3 -c 'import time; print(int(time.time() * 1000))'
